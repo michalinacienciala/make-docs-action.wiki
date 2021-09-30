@@ -12,11 +12,11 @@ Everybody has view access, only members of Keep organisation are allowed to edit
 
 To edit existing UACs documents you must be a member of Keep organisation and must be logged to Google Sheets with your `@keep.network` account.
 
-The list of UACs stored in the document is intended to evolve in time. Initial set of UACs will be defined after (or during) work on a new RFC. As RFCs not always reflect the final design, it is understandable that the list of UACs may need to get modified to reflect the changes in the requirements. Also, granularity of the UACs may increase with time as team gets more information on the design decisions made during feature development.
+The list of UACs stored in the document is intended to evolve over time. Initial set of UACs will be defined after (or during) work on a new RFC. As RFCs not always reflect the final design, it is understandable that the list of UACs may need to get modified to reflect the changes in the requirements. Also, granularity of the UACs may increase with time as team gets more information on the design decisions made during feature development.
 
-Developers working on the implementation of new functionalities and submitting a new PR should think of the list of PR-specific UACs and include them in the PR description. Once reviewed by the reviewer, UACs should get included in the UAC Google Sheet doc corresponding to the modified feature. Status of the UAC should be marked in the `Status | Before the merge to main` column
+Developers working on the implementation of new functionalities and submitting a new PR should think of the list of PR-specific UACs and include them in the PR description. Once reviewed by the reviewer, UACs should get included in the UAC Google Sheet doc corresponding to the modified feature. Status of the UAC should be marked in the `Status | Before the merge to main` column.
 
-[TODO: what if the PR changes old code for which we don't have the UACs doc?
+[TODO: what if the PR changes old code for which we don't have the UACs doc?]
 
 ## Creating UACs document for a new feature
 
