@@ -4,11 +4,11 @@ Everybody has a view access, only members of Keep organisation are allowed to ed
 # UACs for releases
 
 ## Future release:
-* [Random Beacon v2](https://docs.google.com/spreadsheets/d/e/2PACX-1vTryyBjFcpN9cugVP8CWeNkW8ZJiMlwEIe4CP52DzhtbhNQr66WU_N5mObJPoTrGb5uqmPzBnoqjPyM/pubhtml?gid=0&single=true)
+* Future release - Random Beacon: [view](https://docs.google.com/spreadsheets/d/e/2PACX-1vTryyBjFcpN9cugVP8CWeNkW8ZJiMlwEIe4CP52DzhtbhNQr66WU_N5mObJPoTrGb5uqmPzBnoqjPyM/pubhtml), [edit](https://docs.google.com/spreadsheets/d/1_qfo8lvSk9z4Xsb7vCp_j2AuS_zfKVtH7ZRfAGHVjDU/edit?usp=sharing)
 
 ## Old releases:
-* [Release 2021-01-01 - Coverage Pools]()
-* [Release 2020-01-01 - Feature 1, Feature 2]()
+* Release 2021-01-01 - Coverage Pools: [view](), [edit]()
+* Release 2020-01-01 - Feature 1, Feature 2: [view](), [edit]()
 
 [TODO: how to communicate the best which components were released?]
 
@@ -20,7 +20,7 @@ To edit existing UACs documents you must be a member of Keep organisation and mu
 
 The list of UACs stored in the document is intended to evolve over time. Initial set of UACs will be defined after (or during) work on a new RFC. As RFCs not always reflect the final design, it is understandable that the list of UACs may need to get modified to reflect the changes in the requirements. Also, granularity of the UACs may increase with time as team gets more information on the design decisions made during feature development.
 
-Developers working on the implementation of new functionalities and submitting a new PR should think of the list of PR-specific UACs and include them in the PR description. Once reviewed by the reviewer, UACs should get included in the UAC Google Sheet doc corresponding to the modified feature. Status of the UAC should be marked in the `Status | Before the merge to main` column.
+Developers working on the implementation of new functionalities and submitting a new PR should think of the list of PR-specific UACs and include them in the PR description. Once reviewed by the reviewer, UACs should get included in the UAC Google Sheet tab corresponding to the modified feature. Status of the UAC should be marked in the `Before the merge to main` column. UACs for PRs which are not tied to a bigger new functionality should be combined in a separate tab.
 
 [TODO: what if the PR changes old code for which we don't have the UACs doc?]
 
