@@ -1,10 +1,16 @@
-This page contains links to documents listing User Acceptance Criteria (UACs) for features developed across multiple `keep-network` repositories.
-Everybody has view access, only members of Keep organisation are allowed to edit.
+This page contains links to documents listing User Acceptance Criteria (UACs) for releases of Keep Network products developed across multiple `keep-network` repositories.
+Everybody has a view access, only members of Keep organisation are allowed to edit.
 
-# UACs for features
+# UACs for releases
 
+## Future release:
 * [Random Beacon v2](https://docs.google.com/spreadsheets/d/e/2PACX-1vTryyBjFcpN9cugVP8CWeNkW8ZJiMlwEIe4CP52DzhtbhNQr66WU_N5mObJPoTrGb5uqmPzBnoqjPyM/pubhtml?gid=0&single=true)
-* [Another feature](https://docs.google.com/spreadsheets/d/e/2PACX-1vTryyBjFcpN9cugVP8CWeNkW8ZJiMlwEIe4CP52DzhtbhNQr66WU_N5mObJPoTrGb5uqmPzBnoqjPyM/pubhtml?gid=0&single=true)
+
+## Old releases:
+* [Release 2021-01-01 - Coverage Pools]()
+* [Release 2020-01-01 - Feature 1, Feature 2]()
+
+[TODO: how to communicate the best which components were released?]
 
 # Editor's guide
 
